@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 360" width="760" height="360" role="img" aria-label="Elo of each Leura version relative to nokamute, from -374 for v0 to +413 for v8" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif">
+<rect width="760" height="360" rx="6" fill="#ffffff"/>
+<text x="24" y="30" font-size="16" font-weight="600" fill="#191919">Elo of each version against nokamute</text>
+<text x="24" y="50" font-size="12.5" fill="#666666">Matches at 1 second a move. The line at 0 is nokamute, an established open-source engine.</text>
+<path d="M51.6,205.7V312.0q0,4 4,4h16.0q4,0 4,-4V205.7Z" fill="#257de0"/>
+<text x="63.6" y="332.0" font-size="12.5" text-anchor="middle" fill="#191919">−374</text>
+<text x="63.6" y="197.7" font-size="12.5" text-anchor="middle" fill="#666666">v0</text>
+<path d="M130.7,205.7V220.3q0,4 4,4h16.0q4,0 4,-4V205.7Z" fill="#257de0"/>
+<text x="142.7" y="240.3" font-size="12.5" text-anchor="middle" fill="#191919">−63</text>
+<text x="142.7" y="197.7" font-size="12.5" text-anchor="middle" fill="#666666">v1</text>
+<path d="M209.8,205.7V189.7q0,-4 4,-4h16.0q4,0 4,4V205.7Z" fill="#257de0"/>
+<text x="221.8" y="178.7" font-size="12.5" text-anchor="middle" fill="#191919">+68</text>
+<text x="221.8" y="222.7" font-size="12.5" text-anchor="middle" fill="#666666">v2</text>
+<path d="M288.9,205.7V180.6q0,-4 4,-4h16.0q4,0 4,4V205.7Z" fill="#257de0"/>
+<text x="300.9" y="169.6" font-size="12.5" text-anchor="middle" fill="#191919">+99</text>
+<text x="300.9" y="222.7" font-size="12.5" text-anchor="middle" fill="#666666">v3</text>
+<path d="M368.0,205.7V167.9q0,-4 4,-4h16.0q4,0 4,4V205.7Z" fill="#257de0"/>
+<text x="380.0" y="156.9" font-size="12.5" text-anchor="middle" fill="#191919">+142</text>
+<text x="380.0" y="222.7" font-size="12.5" text-anchor="middle" fill="#666666">v4</text>
+<path d="M447.1,205.7V148.4q0,-4 4,-4h16.0q4,0 4,4V205.7Z" fill="#257de0"/>
+<text x="459.1" y="137.4" font-size="12.5" text-anchor="middle" fill="#191919">+208</text>
+<text x="459.1" y="222.7" font-size="12.5" text-anchor="middle" fill="#666666">v5</text>
+<path d="M526.2,205.7V96.0q0,-4 4,-4h16.0q4,0 4,4V205.7Z" fill="#257de0"/>
+<text x="538.2" y="85.0" font-size="12.5" text-anchor="middle" fill="#191919">+386</text>
+<text x="538.2" y="222.7" font-size="12.5" text-anchor="middle" fill="#666666">v6</text>
+<path d="M605.3,205.7V94.5q0,-4 4,-4h16.0q4,0 4,4V205.7Z" fill="#257de0"/>
+<text x="617.3" y="83.5" font-size="12.5" text-anchor="middle" fill="#191919">+391</text>
+<text x="617.3" y="222.7" font-size="12.5" text-anchor="middle" fill="#666666">v7</text>
+<path d="M684.4,205.7V88.0q0,-4 4,-4h16.0q4,0 4,4V205.7Z" fill="#257de0"/>
+<text x="696.4" y="77.0" font-size="12.5" text-anchor="middle" fill="#191919">+413</text>
+<text x="696.4" y="222.7" font-size="12.5" text-anchor="middle" fill="#666666">v8</text>
+<line x1="24" x2="736" y1="205.7" y2="205.7" stroke="#b8b8b8" stroke-width="1"/>
+</svg>
